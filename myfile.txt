@@ -1,3 +1,4 @@
 distance = 300
 distance 500
 password 123456789
+jit institute nagpur
